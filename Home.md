@@ -6,3 +6,5 @@ Project to make polls application using Django.
 
 [Requirements](https://github.com/Sahadporn/ku-polls/wiki/Requirements)
 
+Iteration
+* [Iteration 1](https://github.com/Sahadporn/ku-polls/wiki/Iteration-1-Plan)
